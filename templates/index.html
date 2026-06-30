@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+Whisper AI Benchmark
+</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+🎙 Whisper AI Benchmark
+</h1>
+
+
+<p class="subtitle">
+Latency vs Accuracy Comparison using Whisper Models
+</p>
+
+
+
+<div class="upload-card">
+
+
+<form action="/upload" method="post" enctype="multipart/form-data">
+
+
+<label>
+Upload Audio File
+</label>
+
+
+<input 
+type="file"
+name="audio"
+required>
+
+
+<label>
+Correct Transcript
+</label>
+
+
+<textarea 
+name="correct"
+placeholder="Type the exact sentence spoken in audio"
+required></textarea>
+
+
+
+<button>
+🚀 Run Benchmark
+</button>
+
+
+</form>
+
+
+</div>
+
+
+
+
+{% if results %}
+
+
+<h2>
+📊 Results
+</h2>
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+Model
+</th>
+
+
+<th>
+Whisper Generated Text
+</th>
+
+
+<th>
+Processing Time
+</th>
+
+
+<th>
+WER
+</th>
+
+
+</tr>
+
+
+
+{% for r in results %}
+
+
+<tr>
+
+
+<td>
+{{ r.model }}
+</td>
+
+
+<td>
+{{ r.text }}
+</td>
+
+
+<td>
+{{ r.time }} sec
+</td>
+
+
+<td>
+{{ r.wer }}
+</td>
+
+
+</tr>
+
+
+{% endfor %}
+
+
+
+</table>
+
+
+
+
+
+<div class="conclusion">
+
+
+<h2>
+💡 Benchmark Conclusion
+</h2>
+
+
+<p>
+
+<b>Whisper Tiny:</b>
+Fastest model with lower processing time but lower accuracy.
+
+<br><br>
+
+
+<b>Whisper Base:</b>
+Balanced performance between speed and accuracy.
+
+<br><br>
+
+
+<b>Whisper Small:</b>
+Better accuracy but requires more processing time.
+
+<br><br>
+
+
+<b>Recommendation:</b>
+Use Tiny/Base for real-time applications.
+Use Small when accuracy is more important.
+
+</p>
+
+
+</div>
+
+
+
+{% endif %}
+
+
+
+</div>
+
+
+</body>
+
+
+</html>
