@@ -2,27 +2,51 @@
 
 ## Project Overview
 
-This project is a speech-to-text benchmarking system using OpenAI Whisper models.
+This project is a speech-to-text benchmarking system using OpenAI Whisper AI models.
 
-The system compares three Whisper models:
+The main purpose is to compare different Whisper models based on:
+- Speed (Latency)
+- Accuracy (WER - Word Error Rate)
+
+The same audio file is tested using:
 - Whisper Tiny
 - Whisper Base
 - Whisper Small
-
-The same audio file is processed through all models and their performance is compared based on:
-
-- Processing Time (Latency)
-- Accuracy (Word Error Rate)
 
 ---
 
 ## How It Works
 
-1. User uploads an audio file.
-2. The audio is processed using different Whisper models.
-3. Each model generates a transcript.
-4. Processing time and WER are calculated.
-5. Results are displayed on a web interface.
+User uploads an audio file.
+
+Audio File
+⬇️
+
+Whisper Models  
+(Tiny / Base / Small)
+
+⬇️
+
+Speech converted into Text
+
+⬇️
+
+Performance Comparison
+
+⬇️
+
+Results Displayed
+
+---
+
+## Features
+
+- Upload audio files
+- Convert speech into text
+- Compare multiple Whisper models
+- Measure processing time
+- Calculate transcription accuracy using WER
+- Display benchmark results in web interface
 
 ---
 
@@ -37,16 +61,51 @@ The same audio file is processed through all models and their performance is com
 
 ---
 
-## Features
+## Project Structure
+Whisper-Latency-Accuracy-Benchmark
 
-- Audio upload
-- Speech-to-text conversion
-- Whisper model comparison
-- Latency measurement
-- WER accuracy evaluation
+│
+├── app.py
+├── requirements.txt
+│
+├── templates
+│ └── index.html
+│
+├── static
+│ └── style.css
+│
+└── README.md
 
 ---
 
-## Installation
+## Output
 
-Install required libraries:
+The system displays:
+
+| Model | Generated Text | Processing Time | WER |
+|------|----------------|----------------|-----|
+| Tiny | Whisper Output | Seconds | Score |
+| Base | Whisper Output | Seconds | Score |
+| Small | Whisper Output | Seconds | Score |
+
+---
+
+## Screenshots
+
+### Upload Page
+ 
+ ![alt text](<Screenshot 2026-06-29 161705.png>)
+
+
+### Benchmark Results
+![alt text](<Screenshot 2026-06-29 161823.png>)
+
+---
+
+## Conclusion
+
+This project helps understand the balance between speed and accuracy in speech recognition models.
+
+Whisper Tiny provides faster results, while larger models like Small provide better accuracy.
+
+The benchmark helps choose a suitable model based on application requirements.
