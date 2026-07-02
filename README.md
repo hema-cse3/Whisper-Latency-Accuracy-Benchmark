@@ -1,56 +1,50 @@
-# Whisper AI Latency vs Accuracy Benchmark
+# 🎙 Whisper AI Latency vs Accuracy Benchmark
 
-## Project Overview
 
-This project is a speech-to-text benchmarking system using OpenAI Whisper AI models.
+## 📌 Project Overview
 
-The main purpose is to compare different Whisper models based on:
-- Speed (Latency)
-- Accuracy (WER - Word Error Rate)
+This project is a **speech-to-text benchmarking system** using OpenAI Whisper AI models.
 
-The same audio file is tested using:
+The main goal is to compare different Whisper models based on:
+
+- ⏱ Processing Speed (Latency)
+- 📊 Transcription Accuracy (WER - Word Error Rate)
+
+
+The same audio file is tested using three Whisper models:
+
 - Whisper Tiny
 - Whisper Base
 - Whisper Small
 
----
-
-## How It Works
-
-User uploads an audio file.
-
-Audio File
-⬇️
-
-Whisper Models  
-(Tiny / Base / Small)
-
-⬇️
-
-Speech converted into Text
-
-⬇️
-
-Performance Comparison
-
-⬇️
-
-Results Displayed
 
 ---
 
-## Features
+# ⚙️ How The Project Works
 
-- Upload audio files
-- Convert speech into text
-- Compare multiple Whisper models
-- Measure processing time
-- Calculate transcription accuracy using WER
-- Display benchmark results in web interface
+
+User uploads an audio file
+
+⬇️
+
+Audio is processed by Whisper Models
+
+⬇️
+
+Speech is converted into text
+
+⬇️
+
+Processing time and accuracy are calculated
+
+⬇️
+
+Comparison results are displayed
+
 
 ---
 
-## Technologies Used
+# 🛠 Technologies Used
 
 - Python
 - Flask
@@ -59,13 +53,26 @@ Results Displayed
 - HTML
 - CSS
 
+
 ---
 
-## Project Structure
-Whisper-Latency-Accuracy-Benchmark
+# ✨ Features
 
-│
+✅ Upload audio files  
+✅ Convert speech into text  
+✅ Compare multiple Whisper models  
+✅ Measure processing time  
+✅ Calculate WER accuracy  
+✅ Display benchmark results  
+
+
+---
+
+# 📂 Project Structure
+
+|
 ├── app.py
+│
 ├── requirements.txt
 │
 ├── templates
@@ -76,36 +83,87 @@ Whisper-Latency-Accuracy-Benchmark
 │
 └── README.md
 
+
 ---
 
-## Output
+# 📊 Benchmark Output
 
-The system displays:
+
+The system compares each model based on:
 
 | Model | Generated Text | Processing Time | WER |
-|------|----------------|----------------|-----|
-| Tiny | Whisper Output | Seconds | Score |
-| Base | Whisper Output | Seconds | Score |
-| Small | Whisper Output | Seconds | Score |
+|------|----------------|-----------------|-----|
+| Whisper Tiny | Speech converted text | Faster | Accuracy Score |
+| Whisper Base | Speech converted text | Medium | Accuracy Score |
+| Whisper Small | Speech converted text | Slower | Accuracy Score |
+
+
+### Example Result:
+
+
+| Model | Generated Text | Processing Time | WER |
+|---|---|---|---|
+| Tiny | Hello, I'm learning artificial intelligence | 1.17 sec | 0.6 |
+| Base | Hello, I am learning artificial intelligence | 1.6 sec | 1.0 |
+| Small | Hello, I am learning artificial intelligence | 5.28 sec | 1.0 |
+
 
 ---
 
-## Screenshots
-
-### Upload Page
- 
- ![alt text](<Screenshot 2026-06-29 161705.png>)
+# 🖥️ Application Screenshots
 
 
-### Benchmark Results
+## Upload Interface
+
+![alt text](<Screenshot 2026-06-29 161705.png>)
+
+## Benchmark Result Page
+
 ![alt text](<Screenshot 2026-06-29 161823.png>)
 
 ---
 
-## Conclusion
+# 💡 Benchmark Conclusion
 
-This project helps understand the balance between speed and accuracy in speech recognition models.
 
-Whisper Tiny provides faster results, while larger models like Small provide better accuracy.
+### Whisper Tiny
 
-The benchmark helps choose a suitable model based on application requirements.
+- Fastest model
+- Requires less processing time
+- Accuracy can be lower
+
+
+### Whisper Base
+
+- Balanced performance
+- Good speed and accuracy
+
+
+### Whisper Small
+
+- Better understanding of speech
+- Higher processing time
+
+
+## Recommendation
+
+For real-time applications:
+➡️ Choose Tiny/Base
+
+
+For applications where accuracy is more important:
+➡️ Choose Small
+
+
+---
+
+# 🎯 Learning Outcome
+
+
+Through this project, I learned:
+
+- How speech-to-text AI models work
+- How to compare AI model performance
+- Measuring latency and accuracy
+- Flask web application development
+- AI model integration
