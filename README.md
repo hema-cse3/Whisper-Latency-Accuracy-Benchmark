@@ -1,14 +1,14 @@
-# 🎙 Whisper AI Latency vs Accuracy Benchmark
+# Whisper AI Latency vs Accuracy Benchmark
 
 
-## 📌 Project Overview
+## Project Overview
 
 This project is a **speech-to-text benchmarking system** using OpenAI Whisper AI models.
 
 The main goal is to compare different Whisper models based on:
 
-- ⏱ Processing Speed (Latency)
-- 📊 Transcription Accuracy (WER - Word Error Rate)
+-  Processing Speed (Latency)
+-  Transcription Accuracy (WER - Word Error Rate)
 
 
 The same audio file is tested using three Whisper models:
@@ -20,7 +20,7 @@ The same audio file is tested using three Whisper models:
 
 ---
 
-# ⚙️ How The Project Works
+# How The Project Works
 
 
 User uploads an audio file
@@ -44,7 +44,7 @@ Comparison results are displayed
 
 ---
 
-# 🛠 Technologies Used
+#  Technologies Used
 
 - Python
 - Flask
@@ -56,9 +56,9 @@ Comparison results are displayed
 
 ---
 
-# ✨ Features
+#  Features
 
-✅ Upload audio files  
+ Upload audio files  
 ✅ Convert speech into text  
 ✅ Compare multiple Whisper models  
 ✅ Measure processing time  
@@ -68,25 +68,14 @@ Comparison results are displayed
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
-|
-├── app.py
-│
-├── requirements.txt
-│
-├── templates
-│ └── index.html
-│
-├── static
-│ └── style.css
-│
-└── README.md
+![alt text](image.png)
 
 
 ---
 
-# 📊 Benchmark Output
+#  Benchmark Sample Output
 
 
 The system compares each model based on:
@@ -98,7 +87,7 @@ The system compares each model based on:
 | Whisper Small | Speech converted text | Slower | Accuracy Score |
 
 
-### Example Result:
+### Sample Result:
 
 
 | Model | Generated Text | Processing Time | WER |
@@ -110,7 +99,7 @@ The system compares each model based on:
 
 ---
 
-# 🖥️ Application Screenshots
+#  Application Screenshots
 
 
 ## Upload Interface
@@ -123,7 +112,7 @@ The system compares each model based on:
 
 ---
 
-# 💡 Benchmark Conclusion
+#  Benchmark Conclusion
 
 
 ### Whisper Tiny
@@ -157,7 +146,7 @@ For applications where accuracy is more important:
 
 ---
 
-# 🎯 Learning Outcome
+#  Learning Outcome
 
 
 Through this project, I learned:
@@ -167,3 +156,7 @@ Through this project, I learned:
 - Measuring latency and accuracy
 - Flask web application development
 - AI model integration
+
+# How To Run
+Run application:
+python app.py
